@@ -1,0 +1,22 @@
+.TH MY_SUDO 1
+.SH NAME
+my_sudo \- execute a command as another user
+.SH SYNOPSIS
+.B ./my_sudo -h
+.br
+.B  ./my_sudo [-u user] [-g group] [command [arg ...]]
+.SH DESCRIPTION
+my_sudo allows a permitted user to execute a command as the superuser or another user.
+.SH OPTIONS
+.TP
+.B -h,
+Display a short help message to the standard output and exit.
+.TP
+.B -u user,
+Run the command as a user other than the default target user (usually root).
+.TP
+.B -g group,
+Run the command with the primary group set to group instead of the primary group specified
+by the target user's password database entry.
+.SH AUTHOR
+Mathys Pontieux
